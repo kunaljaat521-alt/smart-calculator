@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Smart Calculator</title>
+
+<style>
+*{
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial,sans-serif;
+    background:#f2f2f2;
+    margin:0;
+    padding:20px;
+    color:#222;
+}
+
+.box{
+    background:white;
+    max-width:550px;
+    margin:20px auto;
+    padding:30px 20px;
+    border-radius:25px;
+    box-shadow:0 5px 20px #bbb;
+    text-align:center;
+}
+
+h1{
+    font-size:42px;
+    margin-top:5px;
+}
+
+h2{
+    font-size:30px;
+}
+
+input,select{
+    width:90%;
+    padding:18px;
+    margin:10px 0;
+    font-size:20px;
+    border:2px solid #ccc;
+    border-radius:15px;
+    box-sizing:border-box;
+}
+
+button{
+    background:#222;
+    color:white;
+    border:none;
+    padding:18px 25px;
+    margin:10px 5px;
+    border-radius:15px;
+    font-size:20px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#444;
+}
+
+.result{
+    margin-top:20px;
+    font-size:22px;
+    font-weight:bold;
+    line-height:1.6;
+}
+
+hr{
+    border:0;
+    border-top:2px solid #eee;
+    margin:30px 0;
+}
+
+.small{
+    font-size:14px;
+    color:#777;
+}
+</style>
+</head>
+
+<body>
+
+<!-- MAIN CALCULATOR -->
+<div class="box">
+
+<h1>🧮 Smart Calculator</h1>
+
+<input type="number" id="num1" placeholder="First number">
+
+<select id="operation">
+    <option value="add">Addition (+)</option>
+    <option value="subtract">Subtraction (-)</option>
+    <option value="multiply">Multiplication (×)</option>
+    <option value="divide">Division (÷)</option>
+</select>
+
+<input type="number" id="num2" placeholder="Second number">
+
+<button onclick="calculate()">Calculate</button>
+
+<div class="result" id="calcResult">
+    Result yahan aayega
+</div>
+
+</div>
+
+
+<!-- EMI CALCULATOR -->
+<div class="box">
+
+<h2>💰 EMI Calculator</h2>
+
+<input type="number" id="loan" placeholder="Loan Amount ₹">
+
+<input type="number" id="rate" placeholder="Annual Interest Rate %">
+
+<input type="number" id="months" placeholder="Loan Tenure (Months)">
+
+<button onclick="calculateEMI()">Calculate EMI</button>
+
+<div class="result" id="emiResult">
+    EMI result yahan aayega
+</div>
+
+</div>
+
+
+<!-- GST CALCULATOR -->
+<div class="box">
+
+<h2>🧾 GST Calculator</h2>
+
+<input type="number" id="gstAmount" placeholder="Amount ₹">
+
+<select id="gstRate">
+    <option value="5">GST 5%</option>
+    <option value="12">GST 12%</option>
+    <option value="18">GST 18%</option>
+    <option value="28">GST 28%</option>
+</select>
+
+<button onclick="calculateGST()">Calculate GST</button>
+
+<div class="result" id="gstResult">
+    GST Result yahan aayega
+</div>
+
+</div>
+
+
+<!-- UNIT CONVERTER -->
+<div class="box">
+
+<h2>📏 Unit Converter</h2>
+
+<input type="number" id="unitValue" placeholder="Number daalo">
+
+<select id="unitType">
+
+    <option value="km_m">Kilometer → Meter</option>
+    <option value="m_km">Meter → Kilometer</option>
+
+    <option value="kg_g">Kilogram → Gram</option>
+    <option value="g_kg">Gram → Kilogram</option>
+
+    <
